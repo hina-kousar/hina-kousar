@@ -4,14 +4,6 @@
 
 ###
 
-<div align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="41" height="23" alt="linkedin logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="41" height="23" alt="gmail logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="41" height="23" alt="discord logo"  />
-</div>
-
-###
-
 <h3 align="center">H! 👋 I'm    - HINA KOUSAR</h3>
 
 ###
@@ -24,15 +16,12 @@
 
 ###
 
-<h6 align="left">ABOUT ME :<br><br>I’m a Software Engineer and B.Tech Computer Science student specializing in AI and ML, with hands-on experience building scalable, data-driven software systems. Proficient in Python, SQL, and machine learning, with strong foundations in backend development, system design, and modern software engineering practices. Seeking software engineering or AI focused roles to deliver reliable, high-performance solutions</h6>
+<h6 align="left">ABOUT ME :<br><br>I’m a Data Analyst pursuing BCA with a strong foundation in EDA, statistical analysis, and business intelligence. I work confidently with Python, SQL, Excel, Tableau, and Power BI, and have hands-on experience in ETL workflows, data modeling, database design, and automated dashboards. I completed an internship at NetAnalytiks as an Accountant and Data Analyst training at CETPA Infotech, where I worked with real-world datasets and reporting tasks. I use AI tools like ChatGPT to automate repetitive tasks and Microsoft Copilot to speed up data cleaning and exploration. I follow modern development practices such as version control, reproducible workflows, and structured analysis pipelines. I’m motivated to grow across the full data lifecycle—from data collection and preprocessing to analysis, visualization, and insight communication—while improving efficiency through automation and AI-driven tools.
+</h6>
 
 ###
 
-<h6 align="left">🔭 I’m currently working on CureHelp+ _ [Medical Science Project]</h6>
-
-###
-
-<h6 align="left">🌱 I’m currently learning Core Python, Automation , Agentic AI and Machine Learning</h6>
+<h6 align="left">🌱 I’m currently learning Core Data Analysis, Accountant and Automation</h6>
 
 ###
 
